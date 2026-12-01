@@ -1,17 +1,32 @@
-# sigap_k3
+# Sigap K3
 
-A new Flutter project.
+Aplikasi Flutter dengan judul SIGAp K3 ini digunakan untuk mempermudah perusahan teknik industri khususnya bagi para mitra kerja samanya dalam mengakses/ mengetahui maps lokasi tempat kerja di site dengan risiko tertentu, dan terdapat keterangan lokasi mana saja yang memiliki potensi bahaya dan tidak sembarang orang bisa mengakses .
 
-## Getting Started
+## Screenshot
 
-This project is a starting point for a Flutter application.
+### Splash Screen dan Login
+<p align="center">
+  <img src="screenshots/splaschscreen.png" width="220">
+  <img src="screenshots/login.png" width="220">
+</p>
 
-A few resources to get you started if this is your first Flutter project:
+### Daftar Unit
+<p align="center">
+  <img src="screenshots/daftarunitsemua.png" width="220">
+  <img src="screenshots/daftarunitsatu.png" width="220">
+  <img src="screenshots/daftarunitdua.png" width="220">
+  <img src="screenshots/daftarunittiga.png" width="220">
+</p>
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+### Peta dan Tentang Aplikasi
+<p align="center">
+  <img src="screenshots/peta.png" width="220">
+  <img src="screenshots/tentangaplikasi.png" width="220">
+</p>
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Cara Menjalankan
+    flutter pub get
+    flutter run
+
+## Dibuat oleh
+Silvia Kurnia A - 24552011151
